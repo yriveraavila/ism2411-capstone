@@ -176,7 +176,7 @@ plt.ylabel("Quantity of Products Purchased")
 plt.xticks(rotation=0)
 plt.tight_layout()
 
-plt.savefig("data/chart1_customer_segment.png")
+plt.savefig("charts/chart1_customer_segment.png")
 plt.show()
 plt.close()
 
@@ -190,7 +190,7 @@ plt.ylabel("Total Revenue ($)")
 plt.xticks(rotation=45)
 plt.tight_layout()
 
-plt.savefig("data/chart2_product_revenue.png")
+plt.savefig("charts/chart2_product_revenue.png")
 plt.show()
 plt.close()
 
@@ -203,6 +203,6 @@ plt.ylabel("Total Revenue ($)")
 plt.xticks(rotation=45)
 plt.tight_layout()
 
-plt.savefig("data/chart3_monthly_revenue.png")
+plt.savefig("charts/chart3_monthly_revenue.png")
 plt.show()
 plt.close()
